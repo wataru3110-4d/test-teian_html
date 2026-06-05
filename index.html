@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>お客さまトップ｜My docomo（店頭スタッフ向け）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Roboto:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- ===== 左サイドナビ ===== -->
+  <aside class="sidenav">
+    <div class="sidenav__group">
+      <button class="navicon" aria-label="メニュー">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <button class="navicon" aria-label="アカウント">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.8"><circle cx="12" cy="9" r="3.2"/><path d="M5.5 19a6.5 6.5 0 0 1 13 0"/><circle cx="12" cy="12" r="9.2"/></svg>
+      </button>
+    </div>
+    <div class="sidenav__group">
+      <button class="navicon" aria-label="タブを閉じる">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9l6 6M15 9l-6 6"/></svg>
+      </button>
+      <button class="navicon navicon--badge" aria-label="アラート">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"><path d="M12 4l9 16H3z"/><path d="M12 10v4" stroke-linecap="round"/><circle cx="12" cy="17" r="0.6" fill="#fff" stroke="none"/></svg>
+        <span class="badge"></span>
+      </button>
+      <button class="navicon navicon--badge" aria-label="お知らせ">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2H4.5z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>
+        <span class="badge"></span>
+      </button>
+      <button class="navicon" aria-label="バッテリー">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.8"><rect x="3" y="8" width="16" height="8" rx="1.5"/><rect x="20" y="10.5" width="1.6" height="3" rx="0.8" fill="#fff" stroke="none"/></svg>
+      </button>
+      <button class="navicon" aria-label="アカウント切替">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.7"><circle cx="9" cy="9" r="2.6"/><path d="M4 18a5 5 0 0 1 10 0"/><path d="M16 8.5a2.4 2.4 0 1 1 .01 0"/><path d="M15 17.5a4.5 4.5 0 0 1 5 0"/></svg>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ===== メイン領域 ===== -->
+  <div class="main">
+
+    <!-- ヘッダー（タブ + ロゴバー） -->
+    <header class="topbar">
+      <!-- 店頭タブ -->
+      <div class="storetab">
+        <div class="storetab__list">
+          <div class="tab tab--current">
+            <span class="tab__bar"></span>
+            <div class="tab__inner">
+              <span class="tab__label">お客さまトップ</span>
+              <span class="tab__icon" aria-label="リンク">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#565a6f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8l4 4-4 4"/></svg>
+              </span>
+            </div>
+          </div>
+          <div class="tab"><div class="tab__inner"><span class="tab__label">テキストダミー</span><span class="tab__close">×</span></div></div>
+          <div class="tab"><div class="tab__inner"><span class="tab__label">テキストダミー</span><span class="tab__close">×</span></div></div>
+          <div class="tab"><div class="tab__inner"><span class="tab__label">テキストダミーテキストダミ…</span><span class="tab__close">×</span></div></div>
+          <div class="tab"><div class="tab__inner"><span class="tab__label">テキストダミーテキストダミ…</span><span class="tab__close">×</span></div></div>
+        </div>
+        <button class="storetab__scroll" aria-label="次へ">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#565a6f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+
+      <!-- ロゴバー -->
+      <div class="logobar">
+        <div class="logobar__left">
+          <span class="brand">
+            <span class="brand__my">My</span><span class="brand__docomo">docomo</span>
+          </span>
+          <span class="logobar__store">XXXXXX店</span>
+        </div>
+        <div class="logobar__right">
+          <span class="logobar__account" aria-label="アカウント">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#565a6f" stroke-width="1.6"><circle cx="12" cy="9" r="3"/><path d="M5.8 19a6.2 6.2 0 0 1 12.4 0"/><circle cx="12" cy="12" r="9"/></svg>
+          </span>
+          <span class="logobar__tel">090-XXXX-XXXX</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- お客さま情報バー -->
+    <section class="custbar">
+      <div class="custbar__profile">
+        <div class="custbar__nameline">
+          <span class="custbar__name">田中 太郎</span>
+          <span class="custbar__sama">さま</span>
+          <span class="vdiv vdiv--8"></span>
+          <span class="custbar__tel">09012345678</span>
+        </div>
+        <div class="custbar__metaline">
+          <span class="custbar__meta">29歳 男性</span>
+          <button class="btn btn--outline">詳細・世帯情報</button>
+        </div>
+      </div>
+      <div class="custbar__visit">
+        <div class="visit__body">
+          <div class="visit__top">
+            <span class="visit__time">本日13:00〜</span>
+            <span class="vdiv vdiv--8"></span>
+            <span class="visit__purpose">機種変更・プラン見直し</span>
+          </div>
+          <div class="visit__sub">
+            <span>前回来店：2024年2月2日</span>
+            <span>見込み顧客：あり</span>
+          </div>
+        </div>
+        <button class="btn btn--outline">事前確認</button>
+      </div>
+    </section>
+
+    <!-- コンテンツ本体 -->
+    <div class="content">
+
+      <!-- 左：メインカラム -->
+      <div class="content__main">
+
+        <!-- 料金サマリ -->
+        <div class="summary">
+          <div class="summary__item">
+            <span class="summary__label">5月のご利用料金</span>
+            <span class="summary__value"><strong class="num">12,700</strong><span class="unit">円</span></span>
+          </div>
+          <span class="vdiv vdiv--16"></span>
+          <div class="summary__item">
+            <span class="summary__label">dポイント残高</span>
+            <span class="summary__value"><strong class="num">50,400</strong><span class="unit unit--p">P</span></span>
+          </div>
+          <button class="btn btn--outline">詳細</button>
+        </div>
+
+        <!-- カードグリッド -->
+        <div class="grid">
+
+          <!-- 利用機種 -->
+          <div class="card">
+            <p class="card__title">利用機種</p>
+            <div class="device">
+              <div class="thumb"></div>
+              <div class="device__info">
+                <p class="device__name">iPhone 16 Pro</p>
+                <p class="device__sub">Seizouxxxxxx</p>
+                <p class="device__sub">シルバー／128GB</p>
+              </div>
+            </div>
+            <div class="device__extra">
+              <p class="kv">利用者：ご契約者と同じ</p>
+              <p class="kv">2年4ヶ月利用／残債 80,000円</p>
+            </div>
+            <div class="memo">
+              <span class="memo__tag">デジ問</span>
+              <p class="memo__q">スマホPC利用で不安なこと</p>
+              <p class="memo__a">外出時の電池の減り具合やバッテリー残量</p>
+            </div>
+          </div>
+
+          <!-- プラン・データ利用料 -->
+          <div class="card">
+            <p class="card__title">プラン・データ利用料</p>
+            <div class="plan">
+              <span class="plan__logo">ギガライト</span>
+              <span class="plan__data"><strong>6.6</strong><span>／7GB 利用中</span></span>
+            </div>
+            <div class="card__block">
+              <p class="card__subtitle">オプション・サービス</p>
+              <div class="chips">
+                <span class="chip">5分通話無料オプション</span>
+                <span class="chip">smartあんしん補償</span>
+                <span class="chip">ファミリー割引適用（代表回線）</span>
+              </div>
+            </div>
+            <div class="memo">
+              <span class="memo__tag">デジ問</span>
+              <p class="memo__q">ドコモMAX</p>
+              <p class="memo__a">知っている</p>
+            </div>
+          </div>
+
+          <!-- クレジット -->
+          <div class="card">
+            <p class="card__title">クレジット</p>
+            <div class="device">
+              <div class="thumb thumb--card"></div>
+              <div class="device__info">
+                <p class="device__name">dカード</p>
+                <div class="device__row">
+                  <span class="device__brand">VISA</span>
+                  <span class="device__exp">2030/03/30</span>
+                </div>
+              </div>
+            </div>
+            <div class="amount">
+              <span class="amount__label">5月利用金額</span>
+              <span class="amount__value"><strong>63,700</strong><span>円</span></span>
+            </div>
+            <div class="memo">
+              <span class="memo__tag">デジ問</span>
+              <p class="memo__q">月額ご利用額</p>
+              <p class="memo__a">10万～15万未満</p>
+            </div>
+          </div>
+
+          <!-- d払い -->
+          <div class="card">
+            <p class="card__title">d払い</p>
+            <div class="device">
+              <div class="thumb thumb--plain">
+                <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="#cc0033" stroke-width="2.4"><rect x="6" y="9" width="36" height="30" rx="4"/><path d="M16 18h7a6 6 0 0 1 0 12h-7zM16 18v12" stroke-linecap="round"/></svg>
+              </div>
+              <div class="device__info">
+                <p class="device__name">利用中</p>
+              </div>
+            </div>
+            <div class="amount">
+              <span class="amount__label">5月利用金額</span>
+              <span class="amount__value"><strong>2,700</strong><span>円</span></span>
+            </div>
+            <div class="memo">
+              <span class="memo__tag">デジ問</span>
+              <p class="memo__q">利用中のキャッシュレス</p>
+              <p class="memo__a">d払い、paypay</p>
+            </div>
+          </div>
+
+          <!-- ドコモ光 -->
+          <div class="card">
+            <p class="card__title">ドコモ光</p>
+            <p class="bigstate bigstate--off">利用なし</p>
+            <div class="memo">
+              <span class="memo__tag">デジ問</span>
+              <p class="memo__q">ネット利用状況</p>
+              <p class="memo__a">フレッツ光</p>
+            </div>
+          </div>
+
+          <!-- ドコモでんき -->
+          <div class="card">
+            <p class="card__title">ドコモでんき</p>
+            <p class="bigstate">利用中</p>
+            <p class="kv">2年4ヶ月利用</p>
+            <div class="memo memo--hidden">
+              <span class="memo__tag">デジ問</span>
+              <p class="memo__q">利用中のキャッシュレス</p>
+              <p class="memo__a">d払い、paypay</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- 右：おすすめ提案 -->
+      <aside class="reco">
+        <p class="reco__title">おすすめ提案</p>
+        <div class="reco__card">
+          <div class="reco__row">
+            <div class="reco__texts"><span class="reco__label">機種</span><span class="reco__value">iPhone 17 Pro</span></div>
+            <button class="reco__comment" aria-label="コメント"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#565a6f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v10H9l-4 4z"/></svg></button>
+          </div>
+          <div class="reco__row">
+            <div class="reco__texts"><span class="reco__label">プラン</span><span class="reco__value">ドコモ ポイ活 MAX</span></div>
+            <button class="reco__comment" aria-label="コメント"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#565a6f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v10H9l-4 4z"/></svg></button>
+          </div>
+          <div class="reco__row">
+            <div class="reco__texts"><span class="reco__label">dカード</span><span class="reco__value">dカードゴールド</span></div>
+            <button class="reco__comment" aria-label="コメント"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#565a6f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v10H9l-4 4z"/></svg></button>
+          </div>
+          <div class="reco__row">
+            <div class="reco__texts"><span class="reco__label">インターネット</span><span class="reco__value">ドコモ光（マンション）</span></div>
+            <button class="reco__comment" aria-label="コメント"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#565a6f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v10H9l-4 4z"/></svg></button>
+          </div>
+          <div class="reco__row">
+            <div class="reco__texts"><span class="reco__label">独自商材</span><span class="reco__value">WindowsセキュリティPro</span></div>
+            <button class="reco__comment" aria-label="コメント"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#565a6f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v10H9l-4 4z"/></svg></button>
+          </div>
+          <div class="reco__footer">
+            <button class="btn btn--outline btn--sm">商材を編集</button>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</div>
+</body>
+</html>
