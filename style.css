@@ -68,15 +68,14 @@ html, body {
   transition: background .15s;
 }
 .navicon:hover { background: rgba(255,255,255,.12); }
+.navicon img { width: 24px; height: 24px; object-fit: contain; display: block; }
 .badge {
   position: absolute;
-  top: 6px;
-  right: 6px;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--docomo-red);
-  border: 1.5px solid var(--text-secondary);
+  top: 5px;
+  right: 5px;
+  width: 10px;
+  height: 10px;
+  display: block;
 }
 
 /* ===== メイン領域 ===== */
@@ -151,6 +150,7 @@ html, body {
 }
 .tab--current .tab__label { color: var(--text-primary); }
 .tab__icon { flex: 0 0 auto; display: flex; }
+.tab__icon img { width: 20px; height: 20px; display: block; }
 .tab__close {
   flex: 0 0 auto;
   width: 18px;
@@ -187,26 +187,16 @@ html, body {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  font-weight: 700;
 }
-.brand__my {
-  background: var(--docomo-red);
-  color: #fff;
-  font-size: 14px;
-  line-height: 1;
-  padding: 4px 6px;
-  border-radius: 10px 10px 10px 2px;
-  font-style: italic;
-}
-.brand__docomo {
-  color: #1a1a1a;
-  font-size: 20px;
-  letter-spacing: -.5px;
+.brand img {
+  width: 135px;
+  height: auto;
+  display: block;
 }
 .logobar__store { font-size: 14px; color: var(--text-primary); }
 .logobar__right { display: flex; align-items: center; gap: 10px; }
 .logobar__account { display: flex; }
+.logobar__account img { width: 22px; height: 22px; display: block; }
 .logobar__tel { font-size: 14px; font-weight: 500; color: var(--text-primary); }
 
 /* ===== お客さま情報バー ===== */
@@ -393,14 +383,9 @@ html, body {
 /* プラン */
 .plan { display: flex; align-items: center; gap: 12px; height: 40px; }
 .plan__logo {
-  font-weight: 700;
-  font-size: 22px;
-  letter-spacing: -1px;
-  color: var(--text-dark);
-  background: linear-gradient(180deg, #ff6699, #cc0033);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  height: 32px;
+  width: auto;
+  display: block;
 }
 .plan__data { display: inline-flex; align-items: flex-end; font-family: var(--font-num); color: var(--text-dark); }
 .plan__data strong { font-size: 24px; font-weight: 700; line-height: 1; }
@@ -503,6 +488,7 @@ html, body {
   cursor: pointer;
 }
 .reco__comment:hover { background: #f0f0f0; }
+.reco__comment img { width: 16px; height: 16px; display: block; }
 .reco__footer { display: flex; justify-content: center; padding: 12px; }
 
 /* ===== レスポンシブ ===== */
